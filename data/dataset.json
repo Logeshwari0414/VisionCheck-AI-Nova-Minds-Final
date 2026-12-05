@@ -1,0 +1,1337 @@
+[
+  {
+    "id": "sample_0001",
+    "image": "sample_0001.png",
+    "scene": [
+      [
+        "red",
+        "blue",
+        "red",
+        "purple",
+        "green",
+        "red"
+      ],
+      [
+        null,
+        "purple",
+        null,
+        "purple",
+        "yellow",
+        "red"
+      ],
+      [
+        "blue",
+        "green",
+        "blue",
+        "green",
+        null,
+        null
+      ]
+    ],
+    "product_categories": [
+      [
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "HOUSEHOLD",
+        "DRINKS"
+      ],
+      [
+        null,
+        "SNACKS",
+        null,
+        "SNACKS",
+        "SNACKS",
+        "SNACKS"
+      ],
+      [
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        null,
+        null
+      ]
+    ],
+    "tasks": [
+      {
+        "id": "count_red",
+        "question": "How many red products are visible on the shelves?",
+        "answer": "4",
+        "type": "counting"
+      },
+      {
+        "id": "count_blue",
+        "question": "How many blue products are visible on the shelves?",
+        "answer": "3",
+        "type": "counting"
+      },
+      {
+        "id": "count_green",
+        "question": "How many green products are visible on the shelves?",
+        "answer": "3",
+        "type": "counting"
+      },
+      {
+        "id": "empty_row",
+        "question": "Which shelf row is completely empty? If none is completely empty, answer 'None'.",
+        "answer": "None",
+        "type": "spatial"
+      },
+      {
+        "id": "misplaced_product",
+        "question": "Each shelf has a category label. Find the one product whose printed category does not match its shelf's category. State the product colour and its current shelf row.",
+        "answer": "Green product labelled HOUSEHOLD on Top shelf",
+        "type": "anomaly"
+      }
+    ],
+    "answer_source": "Computed from the structured scene grid and product-category metadata before model evaluation. Shelf and product category labels are rendered visibly in the image."
+  },
+  {
+    "id": "sample_0002",
+    "image": "sample_0002.png",
+    "scene": [
+      [
+        null,
+        "blue",
+        "green",
+        "red",
+        "yellow",
+        "purple"
+      ],
+      [
+        "green",
+        "purple",
+        "yellow",
+        "red",
+        null,
+        "red"
+      ],
+      [
+        "red",
+        "blue",
+        "purple",
+        "green",
+        "yellow",
+        null
+      ]
+    ],
+    "product_categories": [
+      [
+        null,
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS"
+      ],
+      [
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        null,
+        "SNACKS"
+      ],
+      [
+        "SNACKS",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        null
+      ]
+    ],
+    "tasks": [
+      {
+        "id": "count_red",
+        "question": "How many red products are visible on the shelves?",
+        "answer": "4",
+        "type": "counting"
+      },
+      {
+        "id": "count_blue",
+        "question": "How many blue products are visible on the shelves?",
+        "answer": "2",
+        "type": "counting"
+      },
+      {
+        "id": "count_green",
+        "question": "How many green products are visible on the shelves?",
+        "answer": "3",
+        "type": "counting"
+      },
+      {
+        "id": "empty_row",
+        "question": "Which shelf row is completely empty? If none is completely empty, answer 'None'.",
+        "answer": "None",
+        "type": "spatial"
+      },
+      {
+        "id": "misplaced_product",
+        "question": "Each shelf has a category label. Find the one product whose printed category does not match its shelf's category. State the product colour and its current shelf row.",
+        "answer": "Red product labelled SNACKS on Bottom shelf",
+        "type": "anomaly"
+      }
+    ],
+    "answer_source": "Computed from the structured scene grid and product-category metadata before model evaluation. Shelf and product category labels are rendered visibly in the image."
+  },
+  {
+    "id": "sample_0003",
+    "image": "sample_0003.png",
+    "scene": [
+      [
+        "purple",
+        "red",
+        null,
+        "red",
+        "purple",
+        null
+      ],
+      [
+        null,
+        "green",
+        "yellow",
+        null,
+        "green",
+        "purple"
+      ],
+      [
+        "green",
+        "purple",
+        null,
+        "red",
+        "green",
+        null
+      ]
+    ],
+    "product_categories": [
+      [
+        "DRINKS",
+        "DRINKS",
+        null,
+        "DRINKS",
+        "DRINKS",
+        null
+      ],
+      [
+        null,
+        "SNACKS",
+        "SNACKS",
+        null,
+        "SNACKS",
+        "SNACKS"
+      ],
+      [
+        "SNACKS",
+        "HOUSEHOLD",
+        null,
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        null
+      ]
+    ],
+    "tasks": [
+      {
+        "id": "count_red",
+        "question": "How many red products are visible on the shelves?",
+        "answer": "3",
+        "type": "counting"
+      },
+      {
+        "id": "count_blue",
+        "question": "How many blue products are visible on the shelves?",
+        "answer": "0",
+        "type": "counting"
+      },
+      {
+        "id": "count_green",
+        "question": "How many green products are visible on the shelves?",
+        "answer": "4",
+        "type": "counting"
+      },
+      {
+        "id": "empty_row",
+        "question": "Which shelf row is completely empty? If none is completely empty, answer 'None'.",
+        "answer": "None",
+        "type": "spatial"
+      },
+      {
+        "id": "misplaced_product",
+        "question": "Each shelf has a category label. Find the one product whose printed category does not match its shelf's category. State the product colour and its current shelf row.",
+        "answer": "Green product labelled SNACKS on Bottom shelf",
+        "type": "anomaly"
+      }
+    ],
+    "answer_source": "Computed from the structured scene grid and product-category metadata before model evaluation. Shelf and product category labels are rendered visibly in the image."
+  },
+  {
+    "id": "sample_0004",
+    "image": "sample_0004.png",
+    "scene": [
+      [
+        "yellow",
+        "green",
+        "red",
+        "red",
+        "red",
+        "red"
+      ],
+      [
+        "red",
+        "green",
+        "blue",
+        "yellow",
+        null,
+        "red"
+      ],
+      [
+        "blue",
+        "green",
+        null,
+        null,
+        null,
+        "green"
+      ]
+    ],
+    "product_categories": [
+      [
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS"
+      ],
+      [
+        "SNACKS",
+        "HOUSEHOLD",
+        "SNACKS",
+        "SNACKS",
+        null,
+        "SNACKS"
+      ],
+      [
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        null,
+        null,
+        null,
+        "HOUSEHOLD"
+      ]
+    ],
+    "tasks": [
+      {
+        "id": "count_red",
+        "question": "How many red products are visible on the shelves?",
+        "answer": "6",
+        "type": "counting"
+      },
+      {
+        "id": "count_blue",
+        "question": "How many blue products are visible on the shelves?",
+        "answer": "2",
+        "type": "counting"
+      },
+      {
+        "id": "count_green",
+        "question": "How many green products are visible on the shelves?",
+        "answer": "4",
+        "type": "counting"
+      },
+      {
+        "id": "empty_row",
+        "question": "Which shelf row is completely empty? If none is completely empty, answer 'None'.",
+        "answer": "None",
+        "type": "spatial"
+      },
+      {
+        "id": "misplaced_product",
+        "question": "Each shelf has a category label. Find the one product whose printed category does not match its shelf's category. State the product colour and its current shelf row.",
+        "answer": "Green product labelled HOUSEHOLD on Middle shelf",
+        "type": "anomaly"
+      }
+    ],
+    "answer_source": "Computed from the structured scene grid and product-category metadata before model evaluation. Shelf and product category labels are rendered visibly in the image."
+  },
+  {
+    "id": "sample_0005",
+    "image": "sample_0005.png",
+    "scene": [
+      [
+        "yellow",
+        "yellow",
+        "blue",
+        "blue",
+        "red",
+        null
+      ],
+      [
+        "red",
+        "blue",
+        "green",
+        "red",
+        "yellow",
+        null
+      ],
+      [
+        "red",
+        "purple",
+        "yellow",
+        "purple",
+        "green",
+        null
+      ]
+    ],
+    "product_categories": [
+      [
+        "DRINKS",
+        "SNACKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        null
+      ],
+      [
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        null
+      ],
+      [
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        null
+      ]
+    ],
+    "tasks": [
+      {
+        "id": "count_red",
+        "question": "How many red products are visible on the shelves?",
+        "answer": "4",
+        "type": "counting"
+      },
+      {
+        "id": "count_blue",
+        "question": "How many blue products are visible on the shelves?",
+        "answer": "3",
+        "type": "counting"
+      },
+      {
+        "id": "count_green",
+        "question": "How many green products are visible on the shelves?",
+        "answer": "2",
+        "type": "counting"
+      },
+      {
+        "id": "empty_row",
+        "question": "Which shelf row is completely empty? If none is completely empty, answer 'None'.",
+        "answer": "None",
+        "type": "spatial"
+      },
+      {
+        "id": "misplaced_product",
+        "question": "Each shelf has a category label. Find the one product whose printed category does not match its shelf's category. State the product colour and its current shelf row.",
+        "answer": "Yellow product labelled SNACKS on Top shelf",
+        "type": "anomaly"
+      }
+    ],
+    "answer_source": "Computed from the structured scene grid and product-category metadata before model evaluation. Shelf and product category labels are rendered visibly in the image."
+  },
+  {
+    "id": "sample_0006",
+    "image": "sample_0006.png",
+    "scene": [
+      [
+        "yellow",
+        "purple",
+        "purple",
+        "purple",
+        null,
+        null
+      ],
+      [
+        "red",
+        "yellow",
+        "red",
+        "green",
+        "blue",
+        "purple"
+      ],
+      [
+        "blue",
+        "red",
+        "green",
+        "purple",
+        "blue",
+        "red"
+      ]
+    ],
+    "product_categories": [
+      [
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        null,
+        null
+      ],
+      [
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        "SNACKS"
+      ],
+      [
+        "HOUSEHOLD",
+        "DRINKS",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD"
+      ]
+    ],
+    "tasks": [
+      {
+        "id": "count_red",
+        "question": "How many red products are visible on the shelves?",
+        "answer": "4",
+        "type": "counting"
+      },
+      {
+        "id": "count_blue",
+        "question": "How many blue products are visible on the shelves?",
+        "answer": "3",
+        "type": "counting"
+      },
+      {
+        "id": "count_green",
+        "question": "How many green products are visible on the shelves?",
+        "answer": "2",
+        "type": "counting"
+      },
+      {
+        "id": "empty_row",
+        "question": "Which shelf row is completely empty? If none is completely empty, answer 'None'.",
+        "answer": "None",
+        "type": "spatial"
+      },
+      {
+        "id": "misplaced_product",
+        "question": "Each shelf has a category label. Find the one product whose printed category does not match its shelf's category. State the product colour and its current shelf row.",
+        "answer": "Red product labelled DRINKS on Bottom shelf",
+        "type": "anomaly"
+      }
+    ],
+    "answer_source": "Computed from the structured scene grid and product-category metadata before model evaluation. Shelf and product category labels are rendered visibly in the image."
+  },
+  {
+    "id": "sample_0007",
+    "image": "sample_0007.png",
+    "scene": [
+      [
+        "blue",
+        "purple",
+        "purple",
+        "yellow",
+        null,
+        "red"
+      ],
+      [
+        "blue",
+        "purple",
+        "purple",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        null,
+        "red",
+        "green",
+        "green",
+        null,
+        "green"
+      ]
+    ],
+    "product_categories": [
+      [
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        null,
+        "DRINKS"
+      ],
+      [
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        "HOUSEHOLD",
+        "SNACKS",
+        "SNACKS"
+      ],
+      [
+        null,
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        null,
+        "HOUSEHOLD"
+      ]
+    ],
+    "tasks": [
+      {
+        "id": "count_red",
+        "question": "How many red products are visible on the shelves?",
+        "answer": "3",
+        "type": "counting"
+      },
+      {
+        "id": "count_blue",
+        "question": "How many blue products are visible on the shelves?",
+        "answer": "4",
+        "type": "counting"
+      },
+      {
+        "id": "count_green",
+        "question": "How many green products are visible on the shelves?",
+        "answer": "3",
+        "type": "counting"
+      },
+      {
+        "id": "empty_row",
+        "question": "Which shelf row is completely empty? If none is completely empty, answer 'None'.",
+        "answer": "None",
+        "type": "spatial"
+      },
+      {
+        "id": "misplaced_product",
+        "question": "Each shelf has a category label. Find the one product whose printed category does not match its shelf's category. State the product colour and its current shelf row.",
+        "answer": "Blue product labelled HOUSEHOLD on Middle shelf",
+        "type": "anomaly"
+      }
+    ],
+    "answer_source": "Computed from the structured scene grid and product-category metadata before model evaluation. Shelf and product category labels are rendered visibly in the image."
+  },
+  {
+    "id": "sample_0008",
+    "image": "sample_0008.png",
+    "scene": [
+      [
+        "red",
+        "red",
+        "purple",
+        "red",
+        "green",
+        null
+      ],
+      [
+        "purple",
+        "purple",
+        "green",
+        "blue",
+        null,
+        "yellow"
+      ],
+      [
+        "green",
+        "yellow",
+        "purple",
+        "yellow",
+        "purple",
+        "red"
+      ]
+    ],
+    "product_categories": [
+      [
+        "SNACKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        null
+      ],
+      [
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        null,
+        "SNACKS"
+      ],
+      [
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD"
+      ]
+    ],
+    "tasks": [
+      {
+        "id": "count_red",
+        "question": "How many red products are visible on the shelves?",
+        "answer": "4",
+        "type": "counting"
+      },
+      {
+        "id": "count_blue",
+        "question": "How many blue products are visible on the shelves?",
+        "answer": "1",
+        "type": "counting"
+      },
+      {
+        "id": "count_green",
+        "question": "How many green products are visible on the shelves?",
+        "answer": "3",
+        "type": "counting"
+      },
+      {
+        "id": "empty_row",
+        "question": "Which shelf row is completely empty? If none is completely empty, answer 'None'.",
+        "answer": "None",
+        "type": "spatial"
+      },
+      {
+        "id": "misplaced_product",
+        "question": "Each shelf has a category label. Find the one product whose printed category does not match its shelf's category. State the product colour and its current shelf row.",
+        "answer": "Red product labelled SNACKS on Top shelf",
+        "type": "anomaly"
+      }
+    ],
+    "answer_source": "Computed from the structured scene grid and product-category metadata before model evaluation. Shelf and product category labels are rendered visibly in the image."
+  },
+  {
+    "id": "sample_0009",
+    "image": "sample_0009.png",
+    "scene": [
+      [
+        "green",
+        "blue",
+        "green",
+        null,
+        null,
+        null
+      ],
+      [
+        "purple",
+        "green",
+        "blue",
+        null,
+        "purple",
+        "yellow"
+      ],
+      [
+        "red",
+        "green",
+        "yellow",
+        null,
+        "yellow",
+        "red"
+      ]
+    ],
+    "product_categories": [
+      [
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        null,
+        null,
+        null
+      ],
+      [
+        "DRINKS",
+        "SNACKS",
+        "SNACKS",
+        null,
+        "SNACKS",
+        "SNACKS"
+      ],
+      [
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        null,
+        "HOUSEHOLD",
+        "HOUSEHOLD"
+      ]
+    ],
+    "tasks": [
+      {
+        "id": "count_red",
+        "question": "How many red products are visible on the shelves?",
+        "answer": "2",
+        "type": "counting"
+      },
+      {
+        "id": "count_blue",
+        "question": "How many blue products are visible on the shelves?",
+        "answer": "2",
+        "type": "counting"
+      },
+      {
+        "id": "count_green",
+        "question": "How many green products are visible on the shelves?",
+        "answer": "4",
+        "type": "counting"
+      },
+      {
+        "id": "empty_row",
+        "question": "Which shelf row is completely empty? If none is completely empty, answer 'None'.",
+        "answer": "None",
+        "type": "spatial"
+      },
+      {
+        "id": "misplaced_product",
+        "question": "Each shelf has a category label. Find the one product whose printed category does not match its shelf's category. State the product colour and its current shelf row.",
+        "answer": "Purple product labelled DRINKS on Middle shelf",
+        "type": "anomaly"
+      }
+    ],
+    "answer_source": "Computed from the structured scene grid and product-category metadata before model evaluation. Shelf and product category labels are rendered visibly in the image."
+  },
+  {
+    "id": "sample_0010",
+    "image": "sample_0010.png",
+    "scene": [
+      [
+        "purple",
+        "blue",
+        "blue",
+        "green",
+        "yellow",
+        "yellow"
+      ],
+      [
+        "blue",
+        "green",
+        "green",
+        "green",
+        "red",
+        "red"
+      ],
+      [
+        "red",
+        "blue",
+        "green",
+        null,
+        "red",
+        "blue"
+      ]
+    ],
+    "product_categories": [
+      [
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS"
+      ],
+      [
+        "HOUSEHOLD",
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        "SNACKS"
+      ],
+      [
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        null,
+        "HOUSEHOLD",
+        "HOUSEHOLD"
+      ]
+    ],
+    "tasks": [
+      {
+        "id": "count_red",
+        "question": "How many red products are visible on the shelves?",
+        "answer": "4",
+        "type": "counting"
+      },
+      {
+        "id": "count_blue",
+        "question": "How many blue products are visible on the shelves?",
+        "answer": "5",
+        "type": "counting"
+      },
+      {
+        "id": "count_green",
+        "question": "How many green products are visible on the shelves?",
+        "answer": "5",
+        "type": "counting"
+      },
+      {
+        "id": "empty_row",
+        "question": "Which shelf row is completely empty? If none is completely empty, answer 'None'.",
+        "answer": "None",
+        "type": "spatial"
+      },
+      {
+        "id": "misplaced_product",
+        "question": "Each shelf has a category label. Find the one product whose printed category does not match its shelf's category. State the product colour and its current shelf row.",
+        "answer": "Blue product labelled HOUSEHOLD on Middle shelf",
+        "type": "anomaly"
+      }
+    ],
+    "answer_source": "Computed from the structured scene grid and product-category metadata before model evaluation. Shelf and product category labels are rendered visibly in the image."
+  },
+  {
+    "id": "sample_0011",
+    "image": "sample_0011.png",
+    "scene": [
+      [
+        "red",
+        "purple",
+        "green",
+        "blue",
+        "blue",
+        "yellow"
+      ],
+      [
+        "green",
+        "red",
+        null,
+        "red",
+        null,
+        null
+      ],
+      [
+        "green",
+        "yellow",
+        "red",
+        "yellow",
+        "purple",
+        "green"
+      ]
+    ],
+    "product_categories": [
+      [
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "SNACKS",
+        "DRINKS"
+      ],
+      [
+        "SNACKS",
+        "SNACKS",
+        null,
+        "SNACKS",
+        null,
+        null
+      ],
+      [
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD"
+      ]
+    ],
+    "tasks": [
+      {
+        "id": "count_red",
+        "question": "How many red products are visible on the shelves?",
+        "answer": "4",
+        "type": "counting"
+      },
+      {
+        "id": "count_blue",
+        "question": "How many blue products are visible on the shelves?",
+        "answer": "2",
+        "type": "counting"
+      },
+      {
+        "id": "count_green",
+        "question": "How many green products are visible on the shelves?",
+        "answer": "4",
+        "type": "counting"
+      },
+      {
+        "id": "empty_row",
+        "question": "Which shelf row is completely empty? If none is completely empty, answer 'None'.",
+        "answer": "None",
+        "type": "spatial"
+      },
+      {
+        "id": "misplaced_product",
+        "question": "Each shelf has a category label. Find the one product whose printed category does not match its shelf's category. State the product colour and its current shelf row.",
+        "answer": "Blue product labelled SNACKS on Top shelf",
+        "type": "anomaly"
+      }
+    ],
+    "answer_source": "Computed from the structured scene grid and product-category metadata before model evaluation. Shelf and product category labels are rendered visibly in the image."
+  },
+  {
+    "id": "sample_0012",
+    "image": "sample_0012.png",
+    "scene": [
+      [
+        "blue",
+        "yellow",
+        "purple",
+        "yellow",
+        "red",
+        "green"
+      ],
+      [
+        null,
+        "red",
+        null,
+        "yellow",
+        "blue",
+        null
+      ],
+      [
+        "green",
+        "yellow",
+        "red",
+        "blue",
+        "green",
+        "yellow"
+      ]
+    ],
+    "product_categories": [
+      [
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS"
+      ],
+      [
+        null,
+        "SNACKS",
+        null,
+        "SNACKS",
+        "SNACKS",
+        null
+      ],
+      [
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "SNACKS",
+        "HOUSEHOLD"
+      ]
+    ],
+    "tasks": [
+      {
+        "id": "count_red",
+        "question": "How many red products are visible on the shelves?",
+        "answer": "3",
+        "type": "counting"
+      },
+      {
+        "id": "count_blue",
+        "question": "How many blue products are visible on the shelves?",
+        "answer": "3",
+        "type": "counting"
+      },
+      {
+        "id": "count_green",
+        "question": "How many green products are visible on the shelves?",
+        "answer": "3",
+        "type": "counting"
+      },
+      {
+        "id": "empty_row",
+        "question": "Which shelf row is completely empty? If none is completely empty, answer 'None'.",
+        "answer": "None",
+        "type": "spatial"
+      },
+      {
+        "id": "misplaced_product",
+        "question": "Each shelf has a category label. Find the one product whose printed category does not match its shelf's category. State the product colour and its current shelf row.",
+        "answer": "Green product labelled SNACKS on Bottom shelf",
+        "type": "anomaly"
+      }
+    ],
+    "answer_source": "Computed from the structured scene grid and product-category metadata before model evaluation. Shelf and product category labels are rendered visibly in the image."
+  },
+  {
+    "id": "sample_0013",
+    "image": "sample_0013.png",
+    "scene": [
+      [
+        null,
+        "green",
+        "yellow",
+        "yellow",
+        "yellow",
+        "blue"
+      ],
+      [
+        "red",
+        "purple",
+        "red",
+        "purple",
+        "yellow",
+        "blue"
+      ],
+      [
+        "blue",
+        "green",
+        "purple",
+        "yellow",
+        "green",
+        "blue"
+      ]
+    ],
+    "product_categories": [
+      [
+        null,
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS"
+      ],
+      [
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        "SNACKS"
+      ],
+      [
+        "DRINKS",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD"
+      ]
+    ],
+    "tasks": [
+      {
+        "id": "count_red",
+        "question": "How many red products are visible on the shelves?",
+        "answer": "2",
+        "type": "counting"
+      },
+      {
+        "id": "count_blue",
+        "question": "How many blue products are visible on the shelves?",
+        "answer": "4",
+        "type": "counting"
+      },
+      {
+        "id": "count_green",
+        "question": "How many green products are visible on the shelves?",
+        "answer": "3",
+        "type": "counting"
+      },
+      {
+        "id": "empty_row",
+        "question": "Which shelf row is completely empty? If none is completely empty, answer 'None'.",
+        "answer": "None",
+        "type": "spatial"
+      },
+      {
+        "id": "misplaced_product",
+        "question": "Each shelf has a category label. Find the one product whose printed category does not match its shelf's category. State the product colour and its current shelf row.",
+        "answer": "Blue product labelled DRINKS on Bottom shelf",
+        "type": "anomaly"
+      }
+    ],
+    "answer_source": "Computed from the structured scene grid and product-category metadata before model evaluation. Shelf and product category labels are rendered visibly in the image."
+  },
+  {
+    "id": "sample_0014",
+    "image": "sample_0014.png",
+    "scene": [
+      [
+        "purple",
+        "blue",
+        "green",
+        "blue",
+        "green",
+        "yellow"
+      ],
+      [
+        "yellow",
+        "green",
+        "yellow",
+        "red",
+        "red",
+        "purple"
+      ],
+      [
+        "purple",
+        "blue",
+        null,
+        null,
+        "yellow",
+        "blue"
+      ]
+    ],
+    "product_categories": [
+      [
+        "HOUSEHOLD",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS"
+      ],
+      [
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        "SNACKS",
+        "SNACKS"
+      ],
+      [
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        null,
+        null,
+        "HOUSEHOLD",
+        "HOUSEHOLD"
+      ]
+    ],
+    "tasks": [
+      {
+        "id": "count_red",
+        "question": "How many red products are visible on the shelves?",
+        "answer": "2",
+        "type": "counting"
+      },
+      {
+        "id": "count_blue",
+        "question": "How many blue products are visible on the shelves?",
+        "answer": "4",
+        "type": "counting"
+      },
+      {
+        "id": "count_green",
+        "question": "How many green products are visible on the shelves?",
+        "answer": "3",
+        "type": "counting"
+      },
+      {
+        "id": "empty_row",
+        "question": "Which shelf row is completely empty? If none is completely empty, answer 'None'.",
+        "answer": "None",
+        "type": "spatial"
+      },
+      {
+        "id": "misplaced_product",
+        "question": "Each shelf has a category label. Find the one product whose printed category does not match its shelf's category. State the product colour and its current shelf row.",
+        "answer": "Purple product labelled HOUSEHOLD on Top shelf",
+        "type": "anomaly"
+      }
+    ],
+    "answer_source": "Computed from the structured scene grid and product-category metadata before model evaluation. Shelf and product category labels are rendered visibly in the image."
+  },
+  {
+    "id": "sample_0015",
+    "image": "sample_0015.png",
+    "scene": [
+      [
+        "purple",
+        null,
+        "green",
+        "yellow",
+        "red",
+        "red"
+      ],
+      [
+        "green",
+        "blue",
+        "blue",
+        "red",
+        "purple",
+        null
+      ],
+      [
+        "blue",
+        null,
+        null,
+        "purple",
+        "blue",
+        "blue"
+      ]
+    ],
+    "product_categories": [
+      [
+        "DRINKS",
+        null,
+        "DRINKS",
+        "DRINKS",
+        "DRINKS",
+        "DRINKS"
+      ],
+      [
+        "SNACKS",
+        "SNACKS",
+        "HOUSEHOLD",
+        "SNACKS",
+        "SNACKS",
+        null
+      ],
+      [
+        "HOUSEHOLD",
+        null,
+        null,
+        "HOUSEHOLD",
+        "HOUSEHOLD",
+        "HOUSEHOLD"
+      ]
+    ],
+    "tasks": [
+      {
+        "id": "count_red",
+        "question": "How many red products are visible on the shelves?",
+        "answer": "3",
+        "type": "counting"
+      },
+      {
+        "id": "count_blue",
+        "question": "How many blue products are visible on the shelves?",
+        "answer": "5",
+        "type": "counting"
+      },
+      {
+        "id": "count_green",
+        "question": "How many green products are visible on the shelves?",
+        "answer": "2",
+        "type": "counting"
+      },
+      {
+        "id": "empty_row",
+        "question": "Which shelf row is completely empty? If none is completely empty, answer 'None'.",
+        "answer": "None",
+        "type": "spatial"
+      },
+      {
+        "id": "misplaced_product",
+        "question": "Each shelf has a category label. Find the one product whose printed category does not match its shelf's category. State the product colour and its current shelf row.",
+        "answer": "Blue product labelled HOUSEHOLD on Middle shelf",
+        "type": "anomaly"
+      }
+    ],
+    "answer_source": "Computed from the structured scene grid and product-category metadata before model evaluation. Shelf and product category labels are rendered visibly in the image."
+  }
+]
